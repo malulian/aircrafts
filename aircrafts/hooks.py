@@ -1,7 +1,7 @@
 app_name = "aircrafts"
-app_title = "Aircrafts"
-app_publisher = "na"
-app_description = "na"
+app_title = "aircrafts"
+app_publisher = "osher"
+app_description = "aircrafts"
 app_email = "oshermalul@gmail.com"
 app_license = "mit"
 
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "aircrafts",
 # 		"logo": "/assets/aircrafts/logo.png",
-# 		"title": "Aircrafts",
+# 		"title": "aircrafts",
 # 		"route": "/aircrafts",
 # 		"has_permission": "aircrafts.api.permission.has_app_permission"
 # 	}

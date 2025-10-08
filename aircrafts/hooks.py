@@ -1,7 +1,7 @@
 app_name = "aircrafts"
 app_title = "Aircrafts"
-app_publisher = "Osher"
-app_description = "NA"
+app_publisher = "na"
+app_description = "na"
 app_email = "oshermalul@gmail.com"
 app_license = "mit"
 

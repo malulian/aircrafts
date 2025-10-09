@@ -1,6 +1,6 @@
 ### Aircrafts
 
-NA
+na
 
 ### Installation
 

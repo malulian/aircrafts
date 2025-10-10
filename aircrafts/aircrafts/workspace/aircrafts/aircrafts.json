@@ -1,0 +1,39 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"m9yBym7oZl\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Aircrafts</span>\",\"col\":12}},{\"id\":\"28Oe1PP71k\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Aircraft List\",\"col\":3}}]",
+ "creation": "2025-10-09 14:59:25.748104",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "color-review-points",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Aircrafts",
+ "links": [],
+ "modified": "2025-10-10 02:11:16.797861",
+ "modified_by": "oshermalul@gmail.com",
+ "module": "Aircrafts",
+ "name": "Aircrafts",
+ "number_cards": [],
+ "owner": "oshermalul@gmail.com",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "icon": "",
+   "label": "Aircraft List",
+   "link_to": "Aircraft List",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Aircrafts"
+}
